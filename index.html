@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -1722,10 +1721,10 @@
             const isSupabaseConfigured =
                 typeof SUPABASE_URL === "string" &&
                 /^https?:\/\/.+/i.test(SUPABASE_URL.trim()) &&
-                SUPABASE_URL.trim() !== "SUA_URL_DO_SUPABASE" &&
+                SUPABASE_URL.trim() !== "https://wdjdtpvqqppwvbfjfedy.supabase.co" &&
                 typeof SUPABASE_PUBLISHABLE_KEY === "string" &&
                 SUPABASE_PUBLISHABLE_KEY.trim() !== "" &&
-                SUPABASE_PUBLISHABLE_KEY.trim() !== "SUA_CHAVE_PUBLICAVEL";
+                SUPABASE_PUBLISHABLE_KEY.trim() !== "sb_publishable_Ws1aLpZIpsHMhpI_y8r3dw_--MDJS2O";
 
             const API_URL = isSupabaseConfigured
                 ? SUPABASE_URL.trim().replace(/\/+$/, "") + "/functions/v1/super-gabi-api"
